@@ -1,0 +1,84 @@
+🧠 1. Multi-Agent GenAI Banking Assistant
+Built a multi-agent ADK-based system using Large Language Models for banking workflows
+Designed full pipeline: intent router → agent selection → FAQ matching → retrieval fallback → response generation
+Implemented retrieval-augmented generation (RAG) using:
+Hybrid chunking (LLM, section-wise, object-level: tables/images)
+Embedding-based retrieval + keyword search (MCPs)
+Cross-encoder reranking for optimal context selection
+Enabled multi-hop reasoning over unstructured financial data (documents, policies)
+Served models (Qwen, Gemini Flash) using vLLM for scalable inference
+Delivered citation-based responses with source grounding
+Integrated evaluation pipelines + guardrail microservice (Microsoft Presidio)
+
+👉 Core Stack: LangGraph/ADK, RAG, vLLM, embeddings, reranking, multimodal pipelines
+
+🛡️ 2. AI Guardrail & Secure Evaluation System
+Architected high-performance guardrail microservice for LLM systems
+Implemented input/output scanning pipelines for secure interactions
+Integrated with GenAI pipelines to enforce privacy, compliance, and safe outputs
+Designed system for real-time evaluation pipelines across multiple AI workflows
+
+👉 Core Concepts: AI safety, secure LLM pipelines, evaluation systems
+
+🎯 3. Personalization & Recommendation Engine
+Built large-scale personalization systems and recommendation systems using ALS + BERT4Rec
+Leveraged user behavior + transaction data for targeting and lifecycle segmentation
+Designed embedding-driven recommendation pipelines
+Improved engagement metrics (~40% CTR uplift)
+
+👉 Core Concepts: recommender systems, embeddings, user modeling
+
+🌐 5. Website Answering System (RAG)
+Built information retrieval + RAG system for answering queries from websites
+Extracted, chunked, and indexed web data using vector databases
+Enabled context-aware Q&A with citations
+Designed for high accuracy and low-latency retrieval
+
+👉 Core Concepts: RAG, embeddings, search systems
+
+🌍 6. Multi-Lingual Sentiment Classification
+Developed NLP system supporting 100+ languages using BERT and XLM
+Trained on English data with cross-lingual generalization
+Built scalable pipelines for global sentiment analysis use cases
+
+👉 Core Concepts: NLP, transformers, multilingual modeling
+
+⚠️ 7. Toxicity & Content Moderation System
+Built classification system using FastText + BiLSTM for:
+Hate speech
+Abuse detection
+Bias identification
+Designed for large-scale moderation pipelines
+
+👉 Core Concepts: NLP classification, safety systems
+
+🔁 8. Question Paraphrasing System
+Developed T5-based transformer system for generating paraphrases
+Trained on Quora dataset for semantic equivalence
+Improved search and conversational AI robustness
+
+👉 Core Concepts: seq2seq, transformers, semantic similarity
+
+🧑‍⚕️ 9. Emotion-Aware Conversational AI
+Built chatbot with emotion detection + response generation
+Modeled human-like interaction using NLP signals
+Applied for mental health and engagement systems
+
+👉 Core Concepts: conversational AI, emotion modeling
+
+🏷️ 10. POS Tagger & Linguistic Models
+Built Hindi POS tagging system using:
+Conditional Random Fields (CRF)
+Hidden Markov Models (HMM)
+Focused on low-resource NLP systems
+
+👉 Core Concepts: classical NLP, sequence modeling
+
+🧪 11. Content Safety & Classification Systems
+Built:
+Profanity detection system (n-gram + NLP)
+Video safety filtering models using CV + metadata
+Designed pipelines for brand-safe content filtering at scale
+
+👉 Core Concepts: safety AI, NLP + CV integration
+
