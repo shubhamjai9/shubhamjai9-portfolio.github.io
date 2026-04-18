@@ -142,6 +142,23 @@ document.addEventListener('DOMContentLoaded', function() {
         skillObserver.observe(category);
     });
 
+    // Publication cards animation
+    const publicationObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateX(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.publication-card').forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateX(-30px)';
+        card.style.transition = `all 0.5s ease ${index * 0.15}s`;
+        publicationObserver.observe(card);
+    });
+
     // Active navigation highlighting
     const sections = document.querySelectorAll('section[id]');
     
